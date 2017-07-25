@@ -20,5 +20,5 @@ sudo apt-get install letsencrypt
 ```
 Add Cert
 ```
-letsencrypt certonly --standalone --rsa-key-size 4096 -d WWW.TLD.TLD
+sudo letsencrypt certonly --standalone --rsa-key-size 4096 -d WWW.TLD.TLD
 ```
