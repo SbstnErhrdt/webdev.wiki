@@ -14,6 +14,11 @@ sudo chmod a+x /usr/local/sbin/certbot-auto
 ```
 
 **Ubuntu 16.04**
+Install
+```
+sudo apt-get install letsencrypt
+```
+Add Cert
 ```
 letsencrypt certonly --standalone --rsa-key-size 4096 -d WWW.TLD.TLD
 ```
