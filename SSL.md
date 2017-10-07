@@ -22,3 +22,8 @@ Add Cert
 ```
 sudo letsencrypt certonly --standalone --rsa-key-size 4096 -d WWW.TLD.TLD
 ```
+Renew
+```
+# m h  dom mon dow   command  
+43 2 * * * certbot renew --nginx --quiet
+```
