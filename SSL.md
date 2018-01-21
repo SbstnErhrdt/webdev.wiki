@@ -12,6 +12,10 @@ sudo chmod a+x /usr/local/sbin/certbot-auto
 ./certbot-auto certonly --standalone --rsa-key-size 4096 -d WWW.TLD.TLD
 
 ```
+Renew
+```
+./certbot-auto renew
+```
 
 **Ubuntu 16.04**
 Install
